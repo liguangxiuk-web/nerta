@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ClearView AI - 智能去水印工具",
+  "description": "专业级 AI 去水印工具。上传图片，让我们的 Gemini 高级模型瞬间为您清理水印、Logo 和文字。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
